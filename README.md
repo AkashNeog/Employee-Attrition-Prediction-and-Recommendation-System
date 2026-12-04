@@ -247,7 +247,7 @@ This project is licensed under the MIT License.
 
 **Akash Jyoti Neog**
 
-MBA Major Project
+Personal Project
 
 Employee Attrition Prediction and Recommendation System
 
